@@ -12,6 +12,7 @@ import com.example.byd_sushi.DashboardActivity
 import com.example.byd_sushi.DetailActivity
 import com.example.byd_sushi.databinding.FragmentHomeBinding
 import com.example.byd_sushi.home.pertemuan_10.TenthActivity
+import com.example.byd_sushi.home.pertemuan_13.ThirteenthActivity
 import com.example.byd_sushi.home.pertemuan_3.ThirdActivity
 import com.example.byd_sushi.home.pertemuan_4.FourthActivity
 import com.example.byd_sushi.home.pertemuan_5.FifthActivity
@@ -27,7 +28,8 @@ class HomeFragment : Fragment() {
         HomeMenuModel("third", "✉️", "Kirim Kode", "Pertemuan 3"),
         HomeMenuModel("fourth", "🏫", "Ke Fourth", "Pertemuan 4"),
         HomeMenuModel("fifth", "🧾", "Ke Fifth", "Pertemuan 5"),
-        HomeMenuModel("tenth", "🗂️", "Tab & Produk", "Pertemuan 10")
+        HomeMenuModel("tenth", "🗂️", "Tab & Produk", "Pertemuan 10"),
+        HomeMenuModel("thirteenth", "📷", "QR Code", "Pertemuan 13")
     )
 
     override fun onCreateView(
@@ -59,6 +61,7 @@ class HomeFragment : Fragment() {
                 }
                 "fifth" -> open(FifthActivity::class.java)
                 "tenth" -> open(TenthActivity::class.java)
+                "thirteenth" -> open(ThirteenthActivity::class.java)
             }
         }
 

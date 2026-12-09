@@ -4,6 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.byd_sushi.databinding.ActivityMainBinding
+import com.example.byd_sushi.home.pertemuan_13.ThirteenthActivity
 import com.example.byd_sushi.home.pertemuan_3.ThirdActivity
 import com.example.byd_sushi.home.pertemuan_4.FourthActivity
 import com.example.byd_sushi.home.pertemuan_5.FifthActivity
@@ -36,6 +37,9 @@ class MainActivity : AppCompatActivity() {
         }
         binding.btnToFifth.setOnClickListener {
             startActivity(Intent(this, FifthActivity::class.java))
+        }
+        binding.btnToThirteenth.setOnClickListener {
+            startActivity(Intent(this, ThirteenthActivity::class.java))
         }
     }
 }

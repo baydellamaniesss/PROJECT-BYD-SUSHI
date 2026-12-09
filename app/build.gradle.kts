@@ -51,7 +51,16 @@ dependencies {
     implementation("androidx.viewpager2:viewpager2:1.0.0")              // ViewPager2 (Tab + Onboarding)
     implementation("com.tbuonomo:dotsindicator:5.1.0")                  // Indikator dots onboarding
     implementation("com.github.bumptech.glide:glide:4.16.0")            // Load gambar dari URL
+// ZXing (generate QR)
+    implementation("com.google.zxing:core:3.5.2")
 
+// CameraX
+    implementation("androidx.camera:camera-camera2:1.3.3")
+    implementation("androidx.camera:camera-lifecycle:1.3.3")
+    implementation("androidx.camera:camera-view:1.3.3")
+
+// ML Kit (scan QR)
+    implementation("com.google.mlkit:barcode-scanning:17.2.0")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
